@@ -2,7 +2,7 @@
 
 A veces, las personas no tienen el tiempo suficiente o no pueden brindarle la atención necesaria a sus plantas, pero quieren mantenerlas sanas. Por esto, el proyecto "Sistema de Riego Automático" nace como una solución practica a esta situación.
 
-#Objetivo 
+# Objetivo 
 
 Ayudar a las personas a regar sus plantas
 
