@@ -3,3 +3,4 @@ El diagrama de caja negra es un bosquejo del funcionamiento del dispositivo plan
 ![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/Diagramas%20abstractos/Diagramas/Diagrama%20de%20Caja%20Negra.png)
 # Diagramas tecnológicos
 A sabiendas de lo anterior, el diagrama tecnológico es una evolución del diagrama de caja negra, puesto que añade los componentes electrónicos que se usaran para el desarrollo del trabajo. A continuación, se observa el diagrama tecnológico del sistema de riego:
+![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/Diagramas%20abstractos/Diagramas/Diagrama%20tecnologico.png)
