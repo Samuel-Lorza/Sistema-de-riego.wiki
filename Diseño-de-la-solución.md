@@ -1,0 +1,2 @@
+# Diagramas de caja negra
+El diagrama de caja negra es un bosquejo del funcionamiento del dispositivo planteado, donde se evidencian las variables que obtiene el dispositivo, las entradas por las que recibe estas variables, los actuadores y salidas, que en base a las variables ejecutan las funciones anteriormente dichas en el Github.
