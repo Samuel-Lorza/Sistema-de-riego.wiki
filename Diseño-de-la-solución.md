@@ -4,3 +4,16 @@ El diagrama de caja negra es un bosquejo del funcionamiento del dispositivo plan
 # Diagramas tecnológicos
 A sabiendas de lo anterior, el diagrama tecnológico es una evolución del diagrama de caja negra, puesto que añade los componentes electrónicos que se usaran para el desarrollo del trabajo. A continuación, se observa el diagrama tecnológico del sistema de riego:
 ![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/Diagramas%20abstractos/Diagramas/Diagrama%20tecnologico.png)
+# Diagrama de flujo general del proyecto
+# Impacto ambiental
+Los impactos ambientales de este proyecto son tanto positivos como negativos, entre estos podemos encontrar:
+## Consumo de agua:
+Al igual que con cualquier sistema de riego, existe el riesgo de un consumo excesivo de agua si el sistema no está correctamente calibrado o si se producen fugas.
+## Uso de Energía:
+Aunque el ESP32 es un microcontrolador de bajo consumo energético, el sistema completo incrementar el consumo energético si no se gestiona eficientemente.
+## Reducción de la Huella de Carbono:
+Un sistema de riego automático eficiente puede facilitar el cuidado de plantas en hogares, promoviendo la presencia de vegetación en entornos urbanos, lo que contribuye a la mejora de la calidad del aire y la reducción de la temperatura ambiental. Un riego constante y adecuado mantiene a las plantas en óptimas condiciones, lo que mejora su capacidad para realizar la fotosíntesis y, por lo tanto, su capacidad para absorber CO2 y liberar oxígeno.
+# Acciones propuestas de mitigación
+
+
+
