@@ -4,9 +4,9 @@
 
 # Diseño de PCB en KiCad (teniendo presente el siguiente contenido):
 
-## Diseño esquemático del circuito en pdf y png
-## Diseño de PCB layout (imagen del ruteo)
-## Imagen PNG en 3D del diseño final de la PCB
-## Fotografías de la PCB fabricada
-## Imagen de la PCB con componentes soldados
-## Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
+### Diseño esquemático del circuito en pdf y png
+### Diseño de PCB layout (imagen del ruteo)
+### Imagen PNG en 3D del diseño final de la PCB
+### Fotografías de la PCB fabricada
+### Imagen de la PCB con componentes soldados
+### Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
