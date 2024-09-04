@@ -14,6 +14,9 @@ Aunque el ESP32 es un microcontrolador de bajo consumo energético, el sistema c
 ## Reducción de la Huella de Carbono:
 Un sistema de riego automático eficiente puede facilitar el cuidado de plantas en hogares, promoviendo la presencia de vegetación en entornos urbanos, lo que contribuye a la mejora de la calidad del aire y la reducción de la temperatura ambiental. Un riego constante y adecuado mantiene a las plantas en óptimas condiciones, lo que mejora su capacidad para realizar la fotosíntesis y, por lo tanto, su capacidad para absorber CO2 y liberar oxígeno.
 # Acciones propuestas de mitigación
-
+## Uso de baterías recargables
+El uso de baterías recargables en lugar de baterías regulares que se desecharan después de cumplir su uso mitiga el desperdicio de componentes eléctricos y reduce la contaminación del ambiente
+## Uso de diversos sensores para evitar desperdicio de agua
+El sistema de riego automático cuenta con diversos sensores (sensor de humedad y temperatura, sensor de nivel de agua) permiten un ahorro efectivo del agua dando el riego apropiado cuando es necesitado por la planta así evitando un desperdicio de este recurso natural como lo es el agua
 
 
