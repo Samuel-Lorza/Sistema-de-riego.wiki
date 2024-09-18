@@ -1,18 +1,20 @@
 # Problemática
 
-A veces, las personas no tienen el tiempo suficiente o no pueden brindarle la atención necesaria a sus plantas, pero quieren mantenerlas sanas. Por esto, el proyecto "Sistema de Riego Automático" nace como una solución practica a esta situación.
+Por diversas circunstancias varias personas no poseen el tiempo para brindarle la atención requerida al cuidado de sus plantas, pero desean tener plantas en casa, pues son un buen decorado, el proyecto "Sistema de riego automático" nace como una solución a esta situación para el problema de la disponibilidad buscando la eficiencia en el tiempo disponible y la salud de las plantas
 
 # Objetivo 
 
-Ayudar a las personas a regar sus plantas
+Brindar una herramienta electrónica automatizada e intuitiva para ayudar a las personas que no tengan el tiempo disponible para el cuidado de sus plantas, manteniéndolas sanas bajo las condiciones de humedad dadas por el usuario
 
 # Alcance
 
-El dispositivo esta diseñado para uso domestico, pudiendo regar varias plantas pequeñas (teniendo en cuenta que tengan las mismas necesidades) o una grande. 
+El dispositivo esta diseñado para uso domestico, logrando regar varias plantas pequeñas con la condición de que compartan el mismo requisito de humedad dado por el usuario, el dispositivo también es capaz de regar una planta grande
+
 
 Puede durar hasta tantos días.
 
-El sistema solo se encarga del riego de las plantas.
+
+El sistema se encargara de mantener la humedad solicitada por el usuario atraves del regado en la planta
 
 # Cronograma
 
