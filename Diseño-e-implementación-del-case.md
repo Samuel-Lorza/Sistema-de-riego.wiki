@@ -1,1 +1,0 @@
-# Diseño corte 3D o corte láser
