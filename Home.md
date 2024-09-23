@@ -11,3 +11,6 @@ El presente proyecto, es un sistema de riego automático realizado con un microp
 ### Palabras Clave
 
 Riego automático, humedad, temperatura, dispositivo, microprocesador Esp32, agua, planta, sensores.
+
+![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/Poster%20Sistema%20de%20Riego%20Automatico.jpg)
+
