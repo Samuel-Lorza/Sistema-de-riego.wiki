@@ -14,3 +14,4 @@ Riego automático, humedad, temperatura, dispositivo, microprocesador Esp32, agu
 
 ![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/Poster%20Sistema%20de%20Riego%20Automatico.jpg)
 
+![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/PCB%20y%20sistema.jpg)
