@@ -12,6 +12,9 @@ El presente proyecto, es un sistema de riego automático realizado con un microp
 
 Riego automático, humedad, temperatura, dispositivo, microprocesador Esp32, agua, planta, sensores.
 
+### Video del Proyecto
+[Sistema de Riego Automatico](https://www.youtube.com/watch?v=F4jS3s1XvOc)
+
 ![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/Poster%20Sistema%20de%20Riego%20Automatico.jpg)
 
 ![](https://github.com/Samuel-Lorza/Sistema-de-riego/blob/main/PCB%20y%20sistema.jpg)
